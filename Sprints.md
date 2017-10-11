@@ -13,11 +13,13 @@ Semana 2 (25/09 - 01/10)
 Semana 3 (02/10 - 08/10)
 
    Cadastro e upload de boletos
+
    Front e back do cadastro de boletos
 
 Semana 4(9/10 - 15/10)
     
    Parser:
      Extrair informações dos PDFs dos boletos(valor a pagar)
+
    Fluxo de Caixa
     
