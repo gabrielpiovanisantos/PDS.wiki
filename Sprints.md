@@ -19,8 +19,6 @@ Semana 4(9/10 - 15/10)
     
     Parser:
      Extrair informações dos PDFs dos boletos(valor a pagar)   
+    Fluxo de Caixa
     
-***
-Fluxo de Caixa
-    
-***
+
