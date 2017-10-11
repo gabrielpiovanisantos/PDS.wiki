@@ -16,7 +16,8 @@ Semana 3 (02/10 - 08/10)
    Front e back do cadastro de boletos
 
 Semana 4(9/10 - 15/10)
-    Parser:
+    
+   Parser:
      Extrair informações dos PDFs dos boletos(valor a pagar)
-    Fluxo de Caixa
+   Fluxo de Caixa
     
